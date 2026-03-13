@@ -8,8 +8,7 @@ I'm excited to share my latest achievement:
 - **Issued by:** Ethiopian Institute of Financial Studies
 - **Date:** March 2026
 
-![My Certificate](![photo_2026-03-13_08-15-54](https://github.com/user-attachments/assets/b8c6dc24-73c1-4106-9d40-9261bbaf8e40)
-))
+![photo_2026-03-13_08-15-54](https://github.com/user-attachments/assets/b8c6dc24-73c1-4106-9d40-9261bbaf8e40)
 
 ## 🛠️ Technical Skills
 * **Frameworks:** COBIT 2019, ISO/IEC 27001, NIST CSF, ITIL 4
